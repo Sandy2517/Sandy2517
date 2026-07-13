@@ -81,6 +81,6 @@ TensorFlow, HuggingFace, LoRA, Flower
 
 Email: reshmasandhiya517@gmail.com
 
-LinkedIn: <Add Link>
+LinkedIn: https://www.linkedin.com/in/sandhiya2517?utm_source=share_via&utm_content=profile&utm_medium=member_ios
 
-Portfolio: <Add Link>
+Portfolio: https://sandhiyasportfolio.lovable.app/
