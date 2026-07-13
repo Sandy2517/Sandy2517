@@ -48,7 +48,7 @@ The research explores Federated Learning and Deep Q-Networks (DQN) for privacy-p
 ## Technical Skills
 
 ### Programming Languages
-Python, Java, C, C++, Bash, SQL
+Python, Java, Bash, SQL
 
 ### Security
 Nmap, Wireshark, Burp Suite, Nessus, Metasploit, Splunk, Microsoft Defender XDR, Postman
